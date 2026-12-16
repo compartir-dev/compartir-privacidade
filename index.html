@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compartir · A vida em casa, mais simples</title>
+<meta name="description" content="Partilha a agenda, as tarefas, as compras e as despesas com quem vive contigo. Conhece a Compartir, uma aplicação gratuita e sem anúncios.">
+<link rel="icon" href="marca.webp"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./" aria-label="Compartir, início"><span></span>Compartir</a>
+<nav id="menu"><a href="#funcoes">Funcionalidades</a><a href="#como">Como funciona</a><a href="#duvidas">Perguntas frequentes</a></nav>
+<a class="contact" href="mailto:suporte.compartir@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Contacto</a>
+<button id="toggle" aria-expanded="false" aria-label="Menu" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="intro">
+<h1>A vida em casa,<br><em>mais simples.</em></h1>
+<p>Com a Compartir, juntas a agenda, as tarefas, as compras e as despesas num só lugar. Para todos os que partilham a casa.</p>
+<div class="actions"><a class="primary" href="#funcoes">Explorar a aplicação</a><button id="demo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" d="M10 8.5 15 12 10 15.5Z"/></svg>Ver apresentação</button></div>
+<div class="perks"><span>Gratuita</span><span>Sem anúncios</span><span>Modo offline</span></div>
+</div>
+<div class="cover"><img fetchpriority="high" src="0.webp" alt="Ecrã inicial da Compartir junto a uma chávena de café">
+<div class="alert"><i><svg viewBox="0 0 24 24"><path d="M3 5h2l3 11h11l2-8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg></i><div><b>Lista de compras</b><small>O Miguel adicionou pão</small></div></div>
+<div class="alert done"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></i><div><b>Tarefa concluída</b><small>Regar as plantas</small></div></div>
+</div>
+</section>
+<section id="funcoes"><div class="wrap">
+<h2>A rotina de todos, num só lugar.</h2>
+<div id="tabs" aria-label="Funcionalidades" role="group"></div>
+<div class="feature"><button id="zoom" aria-label="Ampliar imagem"><img id="scene" alt="" src="1.webp"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<div aria-live="polite"><h3 id="title"></h3><p id="desc"></p><div class="controls"><button class="prev" aria-label="Anterior"></button><button class="next" aria-label="Seguinte"></button></div></div></div>
+<small class="note">Imagens ilustrativas geradas com IA. Os ecrãs da aplicação podem variar.</small>
+</div></section>
+<section class="wrap split" id="como"><h2>Como começar<br>a partilhar?</h2>
+<ol><li><b>Cria o teu espaço</b><p>Regista-te com o teu e-mail e dá um nome à tua casa.</p></li><li><b>Convida quem vive contigo</b><p>Envia o código de convite apenas às pessoas que queres incluir no grupo.</p></li><li><b>Organizem a semana</b><p>Marquem o próximo jantar e dividam a lista de compras. As alterações sincronizam-se quando há ligação à Internet.</p></li></ol></section>
+<section class="wrap split" id="duvidas"><h2>Perguntas<br>frequentes</h2><div>
+<details><summary>Onde posso instalar a Compartir?</summary><p>A versão para Android está em preparação para a Google Play. Para saberes mais sobre a disponibilidade para Android ou Windows, <a href="mailto:suporte.compartir@gmail.com">contacta o suporte</a>.</p></details>
+<details><summary>É preciso pagar?</summary><p>A Compartir é um projeto gratuito, sem fins lucrativos e sem publicidade.</p></details>
+<details><summary>Posso usar a aplicação sem Internet?</summary><p>Sim. Os dados já guardados no dispositivo ficam disponíveis offline. É necessária uma ligação para entrar na conta e sincronizar alterações com o grupo.</p></details>
+<details><summary>Quem pode ver os meus registos?</summary><p>Os membros do espaço podem ver os conteúdos partilhados, incluindo medições de saúde. Consulta a <a href="privacidade.html">Política de Privacidade</a> antes de adicionares dados pessoais.</p></details>
+<details><summary>Como elimino a minha conta?</summary><p>Abre Espaço &amp; Conta e escolhe Eliminar Conta e Dados. Também podes <a href="eliminar-conta.html">preparar o pedido por e-mail</a> sem instalar a aplicação.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="./"><span></span>Compartir</a><a href="privacidade.html">Privacidade</a><a href="eliminar-conta.html">Eliminar conta</a><a href="mailto:suporte.compartir@gmail.com">suporte.compartir@gmail.com</a></div></footer>
+<dialog aria-label="Apresentação da Compartir"><button id="close" aria-label="Fechar">×</button><img id="big" alt=""><div class="controls"><button class="prev" aria-label="Anterior"></button><strong id="caption"></strong><button id="play"></button><button class="next" aria-label="Seguinte"></button></div></dialog>
+<script src="site.js"></script></body></html>
